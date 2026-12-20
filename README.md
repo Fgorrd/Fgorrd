@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=Fgorrd&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=experienced%20coder%20%E2%80%A2%20builder%20%E2%80%A2%20maker&descAlignY=56&descSize=18&descColor=c9d1d9" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=sxroom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=experienced%20coder%20%E2%80%A2%20builder%20%E2%80%A2%20maker&descAlignY=56&descSize=18&descColor=c9d1d9" width="100%" alt="header" />
 </div>
 
 <div align="center">
@@ -64,7 +64,7 @@
 <h2 align="center">📈 Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fgorrd&bg_color=0d1117&color=a78bfa&line=6e40c9&point=00d4ff&area=true&area_color=6e40c9&hide_border=true&custom_title=Fgorrd%27s%20Contribution%20Graph" width="98%" alt="activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fgorrd&bg_color=0d1117&color=a78bfa&line=6e40c9&point=00d4ff&area=true&area_color=6e40c9&hide_border=true&custom_title=sxroom%27s%20Contribution%20Graph" width="98%" alt="activity graph" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
