@@ -1,9 +1,9 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=sxroom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=experienced%20coder%20%E2%80%A2%20builder%20%E2%80%A2%20maker&descAlignY=56&descSize=18&descColor=c9d1d9" width="100%" alt="header" />
+﻿<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=sxroom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=developer%20%26%20maker%20%E2%80%A2%20software%20%E2%80%A2%20hardware%20%E2%80%A2%203D&descAlignY=56&descSize=18&descColor=c9d1d9" width="100%" alt="header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=%F0%9F%90%89+Crafting+code+with+style+and+precision;%E2%9A%A1+ESP32+%E2%80%A2+Desktop+%E2%80%A2+Web+%E2%80%A2+3D;%F0%9F%9A%80+Building+things+that+actually+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=%F0%9F%90%89+Building+things+that+actually+work;%E2%9A%99%EF%B8%8F+Software+%E2%80%A2+Hardware+%E2%80%A2+3D+Printing;%F0%9F%9A%80+From+idea+to+working+prototype" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -16,26 +16,22 @@
 
 <h2 align="center">⚡ Tech Stack</h2>
 
+<p align="center"><i>Tools I actually use in my projects</i></p>
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,c,py,js,ts,nodejs,dotnet&theme=dark" alt="languages" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,js,ts&theme=dark" alt="languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,svelte,html,css,sass,electron,arduino,platformio&theme=dark" alt="frameworks and platforms" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,electron,arduino,platformio,html,css&theme=dark" alt="platforms" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,nginx,linux,postgres,mysql&theme=dark" alt="tools and infra" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,neovim,pycharm,blender,figma&theme=dark" alt="editor and design" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,blender,linux&theme=dark" alt="tools" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
