@@ -16,6 +16,10 @@
   <i>I build practical projects across software, hardware, and 3D — from ESP32 devices and desktop apps to printable cases and visual experiments.</i>
 </p>
 
+<p align="center">
+  <sub>⭐ If you find something useful here, a star means a lot.</sub>
+</p>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 <h2 align="center">🚀 Featured Projects</h2>
