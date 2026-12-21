@@ -12,6 +12,39 @@
   <img src="https://img.shields.io/github/stars/Fgorrd?style=for-the-badge&color=a78bfa&labelColor=0d1117&label=STARS" alt="stars" />
 </p>
 
+<p align="center">
+  <i>I build practical projects across software, hardware, and 3D — from ESP32 devices and desktop apps to printable cases and visual experiments.</i>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/Fgorrd/remote-mvp">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=remote-mvp&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="remote-mvp" />
+  </a>
+  <a href="https://github.com/Fgorrd/mini-stick-esp32">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=mini-stick-esp32&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="mini-stick-esp32" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Fgorrd/osint-studio">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=osint-studio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="osint-studio" />
+  </a>
+  <a href="https://github.com/Fgorrd/bloom3d-python">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=bloom3d-python&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="bloom3d-python" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Fgorrd/mini-stick-case">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=mini-stick-case&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="mini-stick-case" />
+  </a>
+  <a href="https://github.com/Fgorrd/arduino-dht-lcd">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=arduino-dht-lcd&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="arduino-dht-lcd" />
+  </a>
+</p>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 <h2 align="center">⚡ Tech Stack</h2>
