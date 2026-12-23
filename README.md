@@ -41,7 +41,9 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/Fgorrd/mini-stick-case">
+    <a href="https://github.com/Fgorrd/wifiqr-card">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=wifiqr-card&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="wifiqr-card" />
+  </a>  <a href="https://github.com/Fgorrd/mini-stick-case">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=mini-stick-case&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="mini-stick-case" />
   </a>
   <a href="https://github.com/Fgorrd/arduino-dht-lcd">
