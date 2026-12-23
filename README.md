@@ -25,11 +25,11 @@
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
+  <a href="https://github.com/Fgorrd/lanbeam">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=lanbeam&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="lanbeam" />
+  </a>
   <a href="https://github.com/Fgorrd/remote-mvp">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=remote-mvp&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="remote-mvp" />
-  </a>
-  <a href="https://github.com/Fgorrd/mini-stick-esp32">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=mini-stick-esp32&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="mini-stick-esp32" />
   </a>
 </p>
 <p align="center">
