@@ -41,7 +41,9 @@
   </a>
 </p>
 <p align="center">
-      <a href="https://github.com/Fgorrd/portpilot">
+        <a href="https://github.com/Fgorrd/focus-timer">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=focus-timer&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="focus-timer" />
+  </a>  <a href="https://github.com/Fgorrd/portpilot">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=portpilot&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="portpilot" />
   </a>  <a href="https://github.com/Fgorrd/wifiqr-card">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Fgorrd&repo=wifiqr-card&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=00d4ff&text_color=c9d1d9" alt="wifiqr-card" />
